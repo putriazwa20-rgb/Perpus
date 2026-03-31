@@ -1,0 +1,456 @@
+/* WARNA UTAMA */
+:root {
+    --brown-dark: #5a3e2b;
+    --brown: #8b5e3c;
+    --brown-soft: #f5eee6;
+}
+
+/* BODY */
+body {
+    background: var(--brown-soft);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* LANDING */
+
+
+body {
+    background: #d9d2c7; /* cream lembut */
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background: #8b5e3c; /* coklat utama */
+    padding: 20px 60px;
+    color: white;
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.hero-card {
+    background: #f5f1ec;
+    max-width: 700px;
+    margin: 120px auto;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.hero-card h1 {
+    color: #5c3b28;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero-card p {
+    color: #444;
+    line-height: 1.8;
+}
+
+.btn-auth {
+    display: inline-block;
+    margin: 15px 10px;
+    padding: 10px 25px;
+    background: #8b5e3c;
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-auth:hover {
+    background: #6f4a2f;
+}
+
+
+/* BUTTON */
+
+
+/* ===== FORM LOGIN & REGISTER ===== */
+input {
+    border-radius: 8px;
+    border: 1px solid #8b5e3c;
+}
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(139, 94, 60, 0.3);
+}
+
+button {
+    background: #8b5e3c !important;
+    border-radius: 8px;
+    color: white;
+}
+
+/* LOGIN & REGISTER THEME */
+.bg-brown-soft {
+    background: #f5eee6;
+}
+
+.border-brown {
+    border-color: #8b5e3c;
+}
+
+.text-brown {
+    color: #8b5e3c;
+}
+
+.focus\:ring-brown:focus {
+    --tw-ring-color: #8b5e3c;
+}
+
+
+
+/* AUTH CARD (LOGIN & REGISTER) */
+.auth-card {
+    background: #ffffff;
+    padding: 32px;
+    width: 380px;
+    border-radius: 14px;
+    border-top: 6px solid #8b5e3c;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== AUTH CENTER FIX ===== */
+.auth-body {
+    min-height: 100vh;
+    background: #f5eee6;
+}
+
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD LOGIN & REGISTER */
+.auth-card {
+    background: #ffffff;
+    width: 380px;
+    padding: 32px;
+    border-radius: 16px;
+    border-top: 6px solid #8b5e3c;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* ===== FORM SPACING ===== */
+.auth-card form > div {
+    margin-bottom: 16px;
+}
+
+.auth-card label {
+    margin-bottom: 6px;
+    display: block;
+    font-weight: 500;
+}
+
+/* INPUT */
+.auth-card input[type="text"],
+.auth-card input[type="email"],
+.auth-card input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #8b5e3c;
+}
+
+/* REMEMBER + LINK */
+.auth-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+/* BUTTON */
+.auth-button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    background: #8b5e3c;
+    color: #fff;
+    font-weight: 600;
+}
+
+.auth-button:hover {
+    background: #5a3e2b;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #6f4e37;
+    color: white;
+    padding: 16px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #5a3e2b;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 18px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+}
+
+.section.white {
+    background: white;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #5a3e2b;
+}
+
+/* GRID */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+
+
+
+/* FITUR */
+.fitur-list {
+    max-width: 500px;
+    margin: auto;
+    line-height: 2;
+}
+
+/* CTA */
+.cta {
+    background: #8b5e3c;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #5a3e2b;
+    color: white;
+}
+
+/* ===== HERO BUTTON ===== */
+.hero-btn {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+/* BUTTON UTAMA */
+
+.btn-brown:hover {
+    background: #5a3e2b;
+}
+
+/* BUTTON OUTLINE */
+
+
+/* HERO SIMPLE */
+.hero-simple {
+    max-width: 700px;
+    margin: 100px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-simple h1 {
+    font-size: 40px;
+    color: #5a3e2b;
+    margin-bottom: 20px;
+}
+
+.hero-simple p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333;
+}
+
+/* Background */
+.bg-brown-soft {
+    background: #f5eee6;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background: #8b5e3c;
+    color: white;
+    padding: 15px 30px;
+}
+
+/* Hero */
+.hero-simple {
+    max-width: 700px;
+    margin: 100px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(0,0,0,.1);
+}
+
+.hero-btn {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* Button */
+.btn-brown {
+    background: #8b5e3c;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-outline {
+    border: 2px solid #8b5e3c;
+    color: #8b5e3c;
+    padding: 10px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 15px;
+    color: #8b5e3c;
+}
+
+/* FIX LINK TIDAK BISA DIKLIK */
+.hero-simple {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-btn a {
+    position: relative;
+    z-index: 10;
+    pointer-events: auto;
+}
+
+/* === FORCE CLICK FIX === */
+body * {
+    pointer-events: auto !important;
+}
+
+.hero-simple,
+.hero-btn,
+.hero-btn a {
+    position: relative !important;
+    z-index: 9999 !important;
+}
+
+/* ===== ADMIN LAYOUT ===== */
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+    background: #f5eee6;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #5a3e2b;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 12px;
+}
+
+.sidebar-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+    border-radius: 8px;
+}
+
+.sidebar-menu a:hover {
+    background: #8b5e3c;
+}
+
+/* CONTENT */
+.admin-content {
+    flex: 1;
+    padding: 30px;
+    background: #f5eee6;
+}
+
+/* TABLE ADMIN */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th,
+.admin-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.admin-table th {
+    background: #8b5e3c;
+    color: white;
+}
+
+.bg-brown {
+    background-color: #6f4e37;
+}
+
+.btn-brown {
+    background-color: #6f4e37;
+    color: #fff;
+}
+
+.btn-brown:hover {
+    background-color: #5a3e2b;
+}
+
